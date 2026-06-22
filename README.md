@@ -1,5 +1,7 @@
 # Infinite Scrolling
 
+MR comment test
+
 My implementation of endless list in RecyclerView written in Kotlin. The most significiant dependencies are enumerated below:
 
 - Gradle 5 + Kotlin DSL for build
